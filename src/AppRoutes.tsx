@@ -1,14 +1,14 @@
 import { Routes, Route } from 'react-router-dom';
-import ListMenuPage from '../pages/ListMenuPage';
-import CreateMenuPage from '../pages/CreateMenuPage';
-import EditMenuPage from '../pages/EditMenuPage';
+import ListBookPage from '../pages/ListBookPage';
+import UpdateBookPage from '../pages/UpdateBookPage';
+import EditBookPage from '../pages/EditBookPage';   // note the capital “B”
 
 const AppRoutes = () => {
   return (
     <Routes>
-      <Route path="/" element={<ListMenuPage />} />
-      <Route path="/create" element={<CreateMenuPage />} />
-      <Route path="/edit/:id" element={<EditMenuPage />} />
+      <Route path="/" element={<ListBookPage />} />
+      <Route path="/update" element={<UpdateBookPage />} />
+      <Route path="/edit" element={<EditBookPage />} />
     </Routes>
   );
 };

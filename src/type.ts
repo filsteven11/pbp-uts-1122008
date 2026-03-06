@@ -1,13 +1,15 @@
-export type MenuSize = 'small' | 'medium' | 'large';
-export type MenuLabel = 'vegan' | 'gluten_free' | 'halal' | 'low_cal';
-export type MenuCategory = 'makanan' | 'minuman';
-
-export interface MenuItem {
-  id?: string;
-  nama: string;
+export interface MenuBook {
+  id: string;
+  judul: string;
   deskripsi: string;
-  harga: number;
-  size: 'small' | 'medium' | 'large';
-  label: 'vegan' | 'gluten_free' | 'halal' | 'low_cal';
-  kategori: 'makanan' | 'minuman';
+  tahun: number;
+  kategori: bookCategory;
+  status: bookStatus;
+  peminjam: string | null;
+  imageurl: string;  
+  createdAt: string;
+  updatedAt: string;
 }
+
+export type bookCategory = 'majalah' | 'novel' | 'pelajaran';
+export type bookStatus = 'available' | 'borrowed';
